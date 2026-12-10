@@ -1,0 +1,9 @@
+.env
+.env.local
+.env.*.local
+.local-uploads
+apps/api/.local-uploads
+apps/web/.next
+apps/api/dist
+packages/shared/dist
+node_modules

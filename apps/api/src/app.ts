@@ -12,7 +12,7 @@ export function createApp(): Express {
   const app = express();
 
   app.set('trust proxy', 1);
-  app.use(helmet());
+  app.use(helmet() as unknown as express.RequestHandler);
   app.use(
     cors({
       origin: (origin, callback) => {
