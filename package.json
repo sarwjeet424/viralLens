@@ -1,0 +1,18 @@
+{
+  "name": "virallens-docchat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ViralLens Take-Home: Private, version-aware, citation-grounded RAG workspace",
+  "packageManager": "pnpm@11.22.0",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"pnpm --filter @virallens/api dev\" \"pnpm --filter @virallens/web dev\"",
+    "build": "pnpm --filter @virallens/shared build && pnpm --filter @virallens/api build && pnpm --filter @virallens/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @virallens/api test",
+    "db:migrate": "pnpm --filter @virallens/api db:migrate"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2"
+  }
+}
