@@ -83,7 +83,7 @@ export async function generateDocumentBrief(
   try {
     const ai = getAiClient();
     const interaction = await ai.interactions.create({
-      model: env.GEMINI_MODEL,
+      model: env.GEMINI_BRIEF_MODEL,
       store: false,
       system_instruction:
         'You summarize uploaded documents accurately so unfamiliar readers immediately understand what is inside. Return ONLY valid JSON with keys: "summary" (2-3 crisp sentences), "keyTopics" (array of 3-5 short topic strings), and "suggestedQuestions" (array of 3 concrete questions answerable from the excerpt). Do not wrap in markdown fences.',

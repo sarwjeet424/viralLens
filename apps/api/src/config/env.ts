@@ -18,9 +18,10 @@ const envSchema = z.object({
   SUPABASE_SERVICE_ROLE_KEY: z.string().optional().default(''),
   SUPABASE_STORAGE_BUCKET: z.string().default('documents'),
   GEMINI_API_KEY: z.string().optional().default(''),
-  GEMINI_MODEL: z.string().default('gemini-4-hydrogen'),
+  GEMINI_MODEL: z.string().default('gemini-3.5-flash-lite'),
+  GEMINI_BRIEF_MODEL: z.string().default('gemini-3.5-flash-lite'),
   GEMINI_EMBEDDING_MODEL: z.string().default('gemini-embedding-001'),
-  MIN_SIMILARITY_THRESHOLD: z.coerce.number().min(0).max(1).default(0.35),
+  MIN_SIMILARITY_THRESHOLD: z.coerce.number().min(0).max(1).default(0.56),
   MAX_FILE_SIZE_MB: z.coerce.number().positive().default(25),
 });
 
