@@ -3,6 +3,7 @@
   "version": 2,
   "installCommand": "cd ../.. && pnpm install",
   "buildCommand": "cd ../.. && pnpm --filter @virallens/shared build && pnpm --filter @virallens/api build",
+  "outputDirectory": "dist",
   "functions": {
     "api/index.ts": {
       "maxDuration": 60
